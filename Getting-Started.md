@@ -25,4 +25,6 @@ python manage.py loaddata db_sample.json  # populate it with sample data
 unzip media_sample.zip  # creates and populate the media folder
 python manage.py runserver  # start the server
 ```
-Also join our discord to stay in contact with current/past website people.
+Also join our discord to stay in contact with current/past website people. <br>
+Also pls pls pls pls pls make your changes on dev first, and then when they work merge with main.
+Merge issues are evil and if you create merge issues you are evil.
